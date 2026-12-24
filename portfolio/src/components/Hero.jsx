@@ -52,7 +52,7 @@ export default function Hero() {
             View Projects
           </a>
           <a
-            href="/resume/Aayusha_KandelCV.pdf"
+            href="/resume/Aayusha_Kandel_CV.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-secondary"
